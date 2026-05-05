@@ -45,7 +45,7 @@
 ## 📁 Observações Finais
  
 > - Novas certificações são adicionadas regularmente conforme avanço em novos cursos e especializações.  
-> - Última atualização: **Outubro de 2025**.
+> - Última atualização: **Maio 2026**.
 
 📬 **Contato:** [LinkedIn](https://www.linkedin.com/in/marcos-gquirino)
 
